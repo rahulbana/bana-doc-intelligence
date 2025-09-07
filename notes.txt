@@ -1,0 +1,7 @@
+curl -X POST "http://127.0.0.1:8000/upload/" \
+  -F "file=@/Users/rahulsinghbana/list2.txt"
+
+curl -X POST "http://127.0.0.1:8000/upload/" \
+-F "file=@/Users/rahulsinghbana/hesc108.pdf"
+
+curl -X POST -H "Content-Type: application/json" -d '{"query": "what is friction"}' http://127.0.0.1:8000/query/
